@@ -437,6 +437,7 @@ stds.wow = {
 		"RequestRaidInfo",
 		"ResetCursor",
 		"securecall",
+		"RunNextFrame",
 		"securecallfunction",
 		"SearchBoxTemplate_OnTextChanged",
 		"SetAchievementSearchString",
@@ -1011,6 +1012,8 @@ stds.wow = {
 
 		C_PartyInfo = {
 			fields = {
+				"GetAvailableLootMethods",
+				"GetLootMethod",
 				"IsCrossFactionParty",
 				"IsDelveInProgress",
 				"IsPartyWalkIn",
@@ -1524,6 +1527,12 @@ stds.wow = {
 				ItemSlotFilterType = {
 					fields = {
 						"NoFilter",
+					},
+				},
+
+				LootMethod = {
+					fields = {
+						"Masterlooter",
 					},
 				},
 
